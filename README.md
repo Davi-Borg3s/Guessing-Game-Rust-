@@ -36,3 +36,12 @@ The `jogo_adivinhação.exe` file (64-bit) is available on this repository's **R
 ```powershell
 .\jogo_adivinhação.exe
 ```
+
+## Linux
+
+The `jogo-adivinhacao-linux` file (64-bit) is available on this repository's **Releases** page. Download it and run it in the Terminal:
+
+```bash
+chmod +x jogo-adivinhacao-linux
+./jogo-adivinhacao-linux
+```
