@@ -28,3 +28,11 @@ The `jogo-adivinhacao-macos` file (universal binary: Intel and Apple Silicon) is
 chmod +x jogo-adivinhacao-macos
 ./jogo-adivinhacao-macos
 ```
+
+## Windows
+
+The `jogo_adivinhação.exe` file (64-bit) is available on this repository's **Releases** page. Download it and double-click to run it, or run it from PowerShell:
+
+```powershell
+.\jogo_adivinhação.exe
+```
