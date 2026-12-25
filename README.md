@@ -1,28 +1,28 @@
 # 🎯 Guessing Game
 
-Jogo simples de adivinhação em Rust: o programa sorteia um número de 1 a 100 e você tenta acertar.
+A simple guessing game in Rust: the program randomly picks a number from 1 to 100 and you try to guess it.
 
-## Pré-requisito
+## Prerequisites
 
-- [Rust](https://www.rust-lang.org/pt-BR/tools/install) instalado
+- [Rust](https://www.rust-lang.org/tools/install) installed
 
-## Como rodar
+## How to run
 
 ```bash
 cargo run
 ```
 
-## Como compilar
+## How to build
 
 ```bash
 cargo build --release
 ```
 
-O executável é gerado em `target/release/`.
+The executable is generated in `target/release/`.
 
 ## macOS
 
-Na página de **Releases** deste repositório tem o arquivo `jogo-adivinhacao-macos` (binário universal: Intel e Apple Silicon). Baixe e execute no Terminal:
+The `jogo-adivinhacao-macos` file (universal binary: Intel and Apple Silicon) is available on this repository's **Releases** page. Download it and run it in the Terminal:
 
 ```bash
 chmod +x jogo-adivinhacao-macos
